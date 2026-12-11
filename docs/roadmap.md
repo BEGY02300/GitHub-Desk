@@ -17,7 +17,7 @@ flowchart TB
     REPO["Dépôt GitHub<br/>code + documentation"]
     BUILDS["GitHub Actions<br/>builds Windows / macOS / Linux"]
     RELEASES["Releases versionnées<br/>archives + SHA-256"]
-    PAGES["GitHub Pages<br/>site + documentation"]
+    PAGES["Cloudflare Pages<br/>site + documentation"]
 
     USER --> UI
     UI <--> CACHE
@@ -41,7 +41,7 @@ flowchart TB
 - [x] Icône de l'application et lancement Windows sans fenêtre console.
 - [x] Builds Windows, macOS et Linux et releases versionnées par GitHub Actions.
 - [x] Sommes SHA-256 pour vérifier les archives publiées.
-- [x] Site de présentation responsive et déploiement GitHub Pages automatisé.
+- [x] Site de présentation responsive et déploiement Cloudflare Pages automatisé.
 - [x] Guides d’installation pour Windows, macOS et les distributions Linux courantes.
 - [x] Téléchargements par plateforme et informations de release synchronisés
   depuis l’API publique GitHub.
@@ -94,14 +94,14 @@ sequenceDiagram
     participant Repo as Dépôt GitHub
     participant CI as GitHub Actions
     participant Release as GitHub Releases
-    participant Pages as GitHub Pages
+    participant Pages as Cloudflare Pages
 
     Dev->>Repo: Push main ou tag vX.Y.Z
     Repo->>CI: Tests + build sur les runners OS
     CI->>Release: Archives versionnées + SHA-256 + notes
     Repo-->>Pages: L'API publique fournit la release et les commits récents
     Dev->>Repo: Modifie docs/
-    Repo->>CI: Déclenche le workflow Pages
+    Repo->>CI: Déclenche le workflow Cloudflare Pages
     CI->>Pages: Publie les pages et guides
 ```
 

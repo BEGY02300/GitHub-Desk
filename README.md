@@ -10,9 +10,9 @@ Une application de bureau en français pour gérer tes dépôts, branches,
 pull requests, issues et workflows — sans le terminal au quotidien.
 
 [Télécharger la dernière version](https://github.com/BEGY02300/GitHub-Desk/releases/latest)
-· [Site du projet](https://begy02300.github.io/GitHub-Desk/)
-· [Guide d’installation](https://begy02300.github.io/GitHub-Desk/installation.html)
-· [Mentions légales](https://begy02300.github.io/GitHub-Desk/legal.html)
+· [Site du projet](https://github-desk.pages.dev/)
+· [Guide d’installation](https://github-desk.pages.dev/installation)
+· [Mentions légales](https://github-desk.pages.dev/legal)
 · [Feuille de route](docs/roadmap.md)
 · [Journal des changements](CHANGELOG.md)
 
@@ -46,7 +46,7 @@ vérifier les changements en ligne.
 ## Télécharger
 
 Les versions publiées sont construites automatiquement pour Windows, macOS et
-Linux par GitHub Actions. Le [site du projet](https://begy02300.github.io/GitHub-Desk/)
+Linux par GitHub Actions. Le [site du projet](https://github-desk.pages.dev/)
 récupère la dernière release, ses paquets, ses sommes SHA-256 et les commits
 récents directement depuis l'API GitHub. Tu peux aussi ouvrir la
 [dernière release](https://github.com/BEGY02300/GitHub-Desk/releases/latest)
@@ -96,7 +96,7 @@ sudo zypper install gh git gtk3 libwebkit2gtk-4_1-0 python3-gobject
 ```
 
 Les autres versions et les étapes détaillées pour Windows et macOS sont dans le
-[guide d'installation complet](https://begy02300.github.io/GitHub-Desk/installation.html).
+[guide d'installation complet](https://github-desk.pages.dev/installation).
 
 Git est aussi requis pour archiver des dépôts. Connecte ton compte une première
 fois avec `gh auth login`. Cette étape est faite volontairement par toi ; les
@@ -138,7 +138,7 @@ flowchart LR
     F --> G
     G --> H["SHA-256"]
     G --> I["GitHub Release<br/>notes générées"]
-    J["Changement dans docs/"] --> K["Workflow GitHub Pages"]
+    J["Changement dans docs/"] --> K["Workflow Cloudflare Pages"]
     K --> L["Site mis à jour"]
 ```
 
@@ -148,20 +148,20 @@ générées à partir des changements GitHub et triées par catégorie ; le dét
 des fonctionnalités livrées est aussi conservé dans le
 [changelog](CHANGELOG.md).
 
-GitHub Pages est activé pour ce dépôt et le premier déploiement a réussi. Les
-modifications de `docs/`, du README ou du changelog déclenchent automatiquement
-les publications suivantes. La liste des versions et l’activité du dépôt sont
-chargées depuis l’API GitHub à chaque visite, indépendamment du dernier
-déploiement Pages.
+Le site de présentation est hébergé **en direct sur Cloudflare Pages**
+(https://github-desk.pages.dev/), sans passer par GitHub Pages. Les modifications
+de `docs/` déclenchent automatiquement les publications suivantes via GitHub
+Actions. La liste des versions et l’activité du dépôt sont chargées depuis
+l’API GitHub à chaque visite, indépendamment du dernier déploiement.
 
 ### Trouver le site dans Google
 
 Le dépôt contient `docs/robots.txt` et `docs/sitemap.xml` pour aider les moteurs
 de recherche à découvrir les pages publiques. Pour accélérer leur découverte,
 une personne propriétaire du site peut ajouter
-`https://begy02300.github.io/GitHub-Desk/` dans
+`https://github-desk.pages.dev/` dans
 [Google Search Console](https://search.google.com/search-console/) et y envoyer
-`https://begy02300.github.io/GitHub-Desk/sitemap.xml`. L’exploration
+`https://github-desk.pages.dev/sitemap.xml`. L’exploration
 et l’indexation prennent du temps et ne garantissent pas une position précise
 dans les résultats.
 
@@ -210,9 +210,9 @@ qu'après action explicite : connecte uniquement des programmes de confiance.
 
 ## Documentation et liens
 
-- [Site de présentation](https://begy02300.github.io/GitHub-Desk/)
-- [Guide d'installation Windows, macOS et Linux](https://begy02300.github.io/GitHub-Desk/installation.html)
-- [Mentions légales et confidentialité](https://begy02300.github.io/GitHub-Desk/legal.html)
+- [Site de présentation](https://github-desk.pages.dev/)
+- [Guide d'installation Windows, macOS et Linux](https://github-desk.pages.dev/installation)
+- [Mentions légales et confidentialité](https://github-desk.pages.dev/legal)
 - [Journal des changements](CHANGELOG.md)
 - [Feuille de route](docs/roadmap.md)
 - [Releases et téléchargements](https://github.com/BEGY02300/GitHub-Desk/releases)
