@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Site et guide d'installation
+    url: https://github-desk.pages.dev/
+    about: Présentation, installation, mentions légales et feuille de route.
+  - name: Signaler une vulnérabilité (privé)
+    url: https://github.com/BEGY02300/GitHub-Desk/security/advisories/new
+    about: Ne publiez pas une faille de sécurité dans une issue publique.
+  - name: Feuille de route
+    url: https://github.com/BEGY02300/GitHub-Desk/blob/main/docs/roadmap.md
+    about: Vérifiez si votre idée ou votre problème y est déjà prévu.

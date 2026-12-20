@@ -63,7 +63,7 @@ flowchart TB
 - [ ] Tester le démarrage réel des artefacts sur Windows 10/11, macOS Intel et
   Apple Silicon, ainsi que Linux.
 - [ ] Ajouter des tests de fumée par système après le packaging.
-- [ ] Documenter une procédure vérifiable de signalement privé des problèmes de
+- [x] Documenter une procédure vérifiable de signalement privé des problèmes de
   sécurité et les versions encore maintenues.
 - [ ] Étudier la signature Windows et la signature/notarisation macOS lorsque
   des certificats éditeur et un budget seront disponibles.
@@ -79,7 +79,7 @@ flowchart TB
 ### 3. Utilisation et communauté
 
 - [ ] Documenter les droits GitHub CLI minimum nécessaires par fonctionnalité.
-- [ ] Ajouter un modèle de rapport de bug et un modèle de demande de
+- [x] Ajouter un modèle de rapport de bug et un modèle de demande de
   fonctionnalité.
 - [ ] Recueillir des retours sur le flux des releases et améliorer les
   téléchargements selon les plateformes les plus utilisées.
