@@ -1,0 +1,55 @@
+name: Demande de fonctionnalité
+description: Proposer une nouvelle fonction ou une amélioration
+title: "[Fonctionnalité]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Décrivez d'abord le besoin, pas seulement la solution imaginée.
+
+  - type: checkboxes
+    id: verifications
+    attributes:
+      label: Vérifications préalables
+      options:
+        - label: J'ai cherché parmi les issues existantes et aucune ne propose déjà cette idée.
+          required: true
+
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel problème cette fonction résoudrait-elle ?
+      placeholder: Quand je fais ..., je dois ..., ce qui est gênant parce que ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution proposée
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+      description: Autres approches, contournements existants, outils concurrents.
+
+  - type: dropdown
+    id: public
+    attributes:
+      label: À qui cela sert ?
+      multiple: true
+      options:
+        - Utilisateur quotidien de l'application
+        - Développeur / contributeur
+        - Utilisateur du serveur MCP
+        - Autre
+
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte supplémentaire
+      description: Maquettes, liens, captures d'écran. Ne joignez aucune donnée personnelle.

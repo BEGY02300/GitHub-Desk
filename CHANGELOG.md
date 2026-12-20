@@ -8,6 +8,10 @@ fonctionnalités du projet.
 
 ### Ajouté
 
+- Fichiers communautaires : licence MIT, code de conduite, guide de
+  contribution, politique de sécurité, modèles d'issue et de pull request.
+- Configuration Dependabot pour les dépendances Python et les GitHub Actions.
+- Workflow de tests unitaires sur Windows déclenché à chaque pull request.
 - Deux parcours d'installation : guidé à l'écran ou par terminal, avec
   téléchargement de la dernière release et contrôle de sa somme SHA-256.
 - Métadonnées de partage et données structurées, fichier `robots.txt` et

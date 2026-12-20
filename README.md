@@ -21,6 +21,9 @@ pull requests, issues et workflows — sans le terminal au quotidien.
 ![Linux](https://img.shields.io/badge/Linux-build%20automatique-FCC624?logo=linux&logoColor=111)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 
+[![Tests](https://github.com/BEGY02300/GitHub-Desk/actions/workflows/ci.yml/badge.svg)](https://github.com/BEGY02300/GitHub-Desk/actions/workflows/ci.yml)
+[![Licence MIT](https://img.shields.io/badge/licence-MIT-2ea44f)](LICENSE)
+
 ---
 
 ## En un coup d'œil
@@ -207,6 +210,30 @@ et l'avatar du compte pour éviter de tout recharger à chaque ouverture.
 Les opérations de suppression demandent une confirmation. Les outils MCP du
 serveur intégré sont en lecture seule. Les serveurs MCP externes ne démarrent
 qu'après action explicite : connecte uniquement des programmes de confiance.
+
+## Contribuer
+
+Les contributions sont bienvenues : rapports de bug, idées, corrections et
+documentation. Lisez [CONTRIBUTING.md](CONTRIBUTING.md) avant d'ouvrir une
+pull request, et utilisez les modèles d'issue prévus à cet effet. En participant,
+vous acceptez le [code de conduite](CODE_OF_CONDUCT.md).
+
+## Sécurité
+
+Pour signaler une vulnérabilité, n'ouvrez pas d'issue publique : utilisez le
+signalement privé dans l'onglet
+[Security](https://github.com/BEGY02300/GitHub-Desk/security/advisories/new)
+du dépôt. Les versions couvertes et le détail de la procédure sont dans
+[SECURITY.md](SECURITY.md).
+
+## Licence
+
+GitHub Desk est distribué sous licence **MIT**. Voir [LICENSE](LICENSE) pour le
+texte complet.
+
+## Auteur
+
+Développé et maintenu par Auguste ([@BEGY02300](https://github.com/BEGY02300)).
 
 ## Documentation et liens
 
