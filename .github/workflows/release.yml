@@ -27,11 +27,11 @@ jobs:
     runs-on: ${{ matrix.runner }}
     steps:
       - name: Récupération du code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Détermination de la version
         id: version
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const tag = context.ref.startsWith("refs/tags/")
@@ -51,7 +51,7 @@ jobs:
 
       - name: Configuration de Python
         if: matrix.platform != 'linux'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -88,7 +88,7 @@ jobs:
           python tools/package.py
 
       - name: Publication des fichiers du build
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: packages-${{ matrix.platform }}
           path: |
@@ -105,7 +105,7 @@ jobs:
     steps:
       - name: Détermination de la version
         id: version
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const tag = context.ref.startsWith("refs/tags/")
@@ -118,7 +118,7 @@ jobs:
             core.setOutput("value", version);
 
       - name: Récupération des paquets
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: packages-*
           path: release
